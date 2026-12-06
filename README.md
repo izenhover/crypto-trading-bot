@@ -29,6 +29,6 @@ To demonstrate the UI, a `run_demo.py` script is included. It generates **mock d
 
 video link:https://youtu.be/nfoB2Xkc0Ms
    
-<img width="1440" height="900" alt="Screenshot (210)" src="https://github.com/user-attachments/assets/5c531b4f-e146-4df2-8755-982b210ad8f7" />
+<img width="1440" height="728" alt="Screenshot 2020" src="https://github.com/user-attachments/assets/e5c5e478-79d7-496d-86f7-9f3ebb6c85c5" />
 
 
