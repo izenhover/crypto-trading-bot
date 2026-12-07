@@ -27,7 +27,7 @@ To demonstrate the UI, a `run_demo.py` script is included. It generates **mock d
    git clone https://github.com/izenhover/crypto-trading-bot.git
    cd crypto-trading-bot
 
-video link:
+video link:https://youtu.be/ZuKCV3M2ag0
    
 <img width="1440" height="900" alt="Screenshot (454)" src="https://github.com/user-attachments/assets/42781e9f-26ed-43ec-b10e-7eedad25b510" />
 
